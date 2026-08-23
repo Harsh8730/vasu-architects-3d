@@ -1,0 +1,186 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Vasu Architects — architecture, interiors and construction consultancy.">
+    <title>Vasu Architects — Design Beyond Walls</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="loader" id="loader">
+        <div>V</div>
+        <p>VASU ARCHITECTS</p>
+    </div>
+    <header id="header"><a class="logo" href="#home"><b>V</b><span>VASU<small>ARCHITECTS</small></span></a>
+        <nav id="nav"><a href="#explorer">3D Explorer</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#studio">Studio</a><a
+                href="#ai">AI Lab</a><a href="#contact">Contact</a></nav>
+        <div class="tools"><button id="lang">हिं</button><button id="theme">☼</button><a class="pill"
+                href="#contact">Start a project</a><button id="menu" class="menu">☰</button></div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="shade"></div>
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-copy reveal">
+                <p class="eyebrow">ARCHITECTURE · INTERIORS · INDIA</p>
+                <h1>Spaces that feel<br><em>like they belong.</em></h1>
+                <p data-en="We design calm, characterful places around the way you live — thoughtful on paper, precise on site, memorable every day."
+                    data-hi="हम आपके जीने के तरीके के अनुरूप शांत, विशिष्ट स्थान बनाते हैं — कागज़ पर विचारशील, साइट पर सटीक और हर दिन यादगार।">
+                    We design calm, characterful places around the way you live — thoughtful on paper, precise on site,
+                    memorable every day.</p>
+                <div class="hero-actions"><a class="btn gold" href="#projects">View selected work <span>↗</span></a><a
+                        class="btn glass" href="assets/Vasu-Varshney-Portfolio.pdf" target="_blank">Download portfolio
+                        <span>↓</span></a></div>
+            </div>
+            <aside class="hero-card"><span>FEATURED / 2026</span><strong>The Courtyard<br>Residence</strong><a
+                    href="#projects">Explore project <b>↗</b></a></aside>
+            <div class="hero-foot"><span>DESIGN WITH PURPOSE · BUILT WITH CLARITY</span><span>SCROLL TO EXPLORE ↓</span>
+            </div>
+        </section>
+        <div class="marquee" aria-hidden="true">
+            <div>ARCHITECTURE <i>✦</i> INTERIORS <i>✦</i> VISUALISATION <i>✦</i> LANDSCAPE <i>✦</i> ARCHITECTURE
+                <i>✦</i> INTERIORS <i>✦</i> VISUALISATION <i>✦</i> LANDSCAPE <i>✦</i></div>
+        </div>
+        <link rel="stylesheet" href="redesign.css">
+        <section class="explorer" id="explorer">
+            <div class="explorer-copy"><small class="section-no">INTERACTIVE / 3D HOUSE</small><h2>Explore every<br><em>angle.</em></h2><p>Drag to rotate, scroll or pinch to zoom, and use the controls to study the architecture in daylight or after dark.</p><div class="explorer-features"><span>360° orbit</span><span>Touch ready</span><span>Day + night</span></div></div>
+            <div class="viewer-shell"><canvas id="houseCanvas" aria-label="Interactive 3D model of a modern Vasu Architects house"></canvas><div class="viewer-top"><span><i></i> LIVE 3D</span><b id="viewLabel">Exterior · Day</b></div><div class="viewer-help" id="viewerHelp">Drag to rotate · Pinch to zoom</div><div class="viewer-controls" aria-label="3D viewer controls"><button class="active" id="rotateToggle" type="button">↻ Auto rotate</button><button id="roofToggle" type="button">⌂ Hide roof</button><button id="lightToggle" type="button">☾ Night</button><button id="resetView" type="button">⌖ Reset</button></div><div class="viewer-loading" id="viewerLoading"><span></span>Building your view…</div></div>
+        </section>
+        <section class="section" id="studio"><small class="section-no">01 / THE STUDIO</small>
+            <div class="intro">
+                <h2>Every space begins<br>with a <em>human story.</em></h2>
+                <div>
+                    <p>Vasu Architects is a design-led studio creating homes, interiors and commercial spaces that
+                        balance clarity, character and context.</p>
+                    <p>We bring planning, visualisation and execution guidance together—so every idea stays coherent
+                        from concept to completion.</p><a class="line" href="assets/Vasu-Varshney-Portfolio.pdf"
+                        target="_blank">Discover the portfolio ↗</a>
+                </div>
+            </div>
+            <div class="stats">
+                <div><b data-count="50">0</b><span>Design concepts</span></div>
+                <div><b data-count="6">0</b><span>Specialist services</span></div>
+                <div><b data-count="360">0</b><span>Degree support</span></div>
+                <div><b>01</b><span>Unified vision</span></div>
+            </div>
+        </section>
+        <section class="section projects" id="projects">
+            <div class="head">
+                <div><small class="section-no">02 / SELECTED WORK</small>
+                    <h2>Built around <em>life.</em></h2>
+                </div>
+                <div class="filters"><button class="active" data-filter="all">All</button><button
+                        data-filter="residential">Residential</button><button
+                        data-filter="commercial">Commercial</button><button
+                        data-filter="interior">Interior</button><button data-filter="renovation">Renovation</button>
+                </div>
+            </div>
+            <div class="project-grid" id="projectGrid"></div><button class="btn outline more" id="loadMore">View more
+                projects ＋</button>
+        </section>
+        <section class="section transformation">
+            <div class="head">
+                <div><small class="section-no">03 / TRANSFORMATION</small>
+                    <h2>See the <em>difference.</em></h2>
+                </div>
+                <p>Drag the slider to reveal how considered design can transform a space.</p>
+            </div>
+            <div class="compare" id="compare"><img
+                    src="assets/portfolio/vasu-012.jpg"
+                    alt="Before">
+                <div id="after" class="after"><img
+                        src="assets/portfolio/vasu-013.jpg"
+                        alt="After"></div>
+                <div id="handle" class="handle">↔</div><b>BEFORE</b><b>AFTER</b>
+            </div>
+        </section>
+        <section class="section services" id="services"><small class="section-no">04 / CAPABILITIES</small>
+            <div class="services-title">
+                <h2>One vision.<br><em>Every detail.</em></h2>
+                <p>Complete design support tailored to the site, budget and ambition of every client.</p>
+            </div>
+            <div id="serviceList" class="service-list"></div>
+        </section>
+        <section class="section media">
+            <div class="head">
+                <div><small class="section-no">05 / DESIGN JOURNEY</small>
+                    <h2>From plan to <em>place.</em></h2>
+                </div>
+            </div>
+            <div class="tabs" id="mediaTabs"><button class="active" data-media="plan">2D Plans</button><button
+                    data-media="elevation">3D Elevations</button><button
+                    data-media="walkthrough">Walkthroughs</button><button data-media="progress">Site Progress</button>
+            </div>
+            <div class="media-stage" id="mediaStage"></div>
+        </section>
+        <section class="section ai" id="ai">
+            <div><small class="section-no">06 / VASU AI LAB</small>
+                <p class="chip">✦ EARLY DESIGN INTELLIGENCE</p>
+                <h2>Imagine your space<br><em>before it exists.</em></h2>
+                <p>Turn your preferences into a useful starting brief for your architect.</p>
+            </div>
+            <div class="ai-panel">
+                <div class="tabs" id="aiTabs"><button class="active" data-tool="recommend">House style</button><button
+                        data-tool="palette">Palette</button><button data-tool="room">Room style</button><button
+                        data-tool="budget">Budget</button></div>
+                <form id="aiForm">
+                    <div id="aiFields"></div><button class="btn gold">Generate recommendation ✦</button>
+                </form>
+                <div id="aiResult" class="ai-result"></div>
+            </div>
+        </section>
+        <section class="section testimonials"><small class="section-no">07 / CLIENT VOICES</small>
+            <div class="quote"><button id="prev">←</button>
+                <blockquote id="quote"></blockquote><button id="next">→</button>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <div><small class="section-no">08 / START A CONVERSATION</small>
+                <h2>Have a site?<br><em>Let’s shape its future.</em></h2>
+                <p>Tell us what you’re planning. We’ll respond with the right next step.</p>
+                <div class="contact-links"><a href="tel:+919149174932">Call now ↗</a><a
+                        href="https://wa.me/919149174932?text=Hello%20Vasu%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                        target="_blank">WhatsApp ↗</a><a
+                        href="https://www.google.com/maps/search/?api=1&query=Vasu+Architects" target="_blank">Google
+                        Maps ↗</a></div>
+            </div>
+            <form id="contactForm"><label>Name<input name="name" required
+                        placeholder="Your full name"></label><label>Phone<input name="phone" required
+                        placeholder="+91"></label><label>Project type<select name="type">
+                        <option>Residential Architecture</option>
+                        <option>Commercial Architecture</option>
+                        <option>Interior Design</option>
+                        <option>3D Elevation</option>
+                        <option>Renovation</option>
+                    </select></label>
+                <div class="form-row"><label>Approx. area<input name="area"
+                            placeholder="1800 sq ft"></label><label>Appointment<input name="date" type="date"></label>
+                </div><label>Project brief<textarea name="message" rows="3"
+                        placeholder="Location, requirements, timeline..."></textarea></label><button
+                    class="btn gold">Send inquiry ↗</button>
+                <p id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+    <footer><a class="logo" href="#home"><b>V</b><span>VASU<small>ARCHITECTS</small></span></a>
+        <p>Architecture · Interiors · Consultancy</p>
+        <div><a href="#">Instagram</a> <a href="#">Facebook</a> <a href="#">YouTube</a></div><small>© <span
+                id="year"></span> Vasu Architects.</small>
+    </footer><a class="floating" href="https://wa.me/919149174932" target="_blank">◉ <span>Let’s talk</span></a>
+    <dialog id="modal"><button id="close">×</button>
+        <div id="modalContent"></div>
+    </dialog>
+    <script src="script.js"></script>
+    <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+    <script type="module" src="explorer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,5 @@
+.tools/
+.chrome-test*/
+.edge-test*/
+site-preview*.png
+
