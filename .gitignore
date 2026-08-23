@@ -2,4 +2,4 @@
 .chrome-test*/
 .edge-test*/
 site-preview*.png
-
+debug.log
